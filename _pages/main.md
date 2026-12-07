@@ -101,6 +101,32 @@ I am passionate about developing an interdisciplinary approach to unraveling the
 * Technical Program Committees member of 2024 3rd International Conference on Neuromorphic Computing (ICNC)
 * Topic Leader of 2023 Telluride Neuromorphic Cognition Engineering Workshop
 
+# Paper Review
+* IEEE Transactions on Circuits and Systems I: Regular Papers
+* IEEE Transactions on Circuits and Systems II: Express Briefs
+* IEEE Transactions on Biomedical Circuits and Systems
+* IEEE Transactions on Cognitive and Developmental Systems
+* IEEE Journal on Emerging and Selected Topics in Circuits and Systems
+* Neural Networks
+* Nature npj Unconventional Computing
+* Artificial Intelligence Review
+* Neurocomputing
+* Memetic Computing
+* 2027 IEEE/ACM Design Automation Conference (DAC)
+* 2027 International Conference on Learning Representations (ICLR)
+* 2026 IEEE International Symposium on Circuits & Systems (ISCAS)
+* 2025 IEEE/ACM International Conference on Neuromorphic Systems (ICONS)
+* 2025 IEEE International Symposium on Circuits & Systems (ISCAS)
+* 2025 International Conference on Learning Representations (ICLR)
+* 2024 Conference on Neural Information Processing Systems (NeurIPS/NIPS)
+* 2024 IEEE/ACM International Conference on Neuromorphic Systems (ICONS)
+* 2024 IEEE Biomedical Circuits and Systems Conference (BIOCAS)
+* 2023 IEEE Biomedical Circuits and Systems Conference (BIOCAS)
+* 2023 IEEE International Symposium on Circuits & Systems (ISCAS)
+* 2022 IEEE International Symposium on Circuits & Systems (ISCAS)
+* 2022 IEEE International Midwest Symposium on Circuits and Systems (MWSCAS)
+* 2021 IEEE International Midwest Symposium on Circuits and Systems (MWSCAS)
+
 # Social Services
 * STEM4ALL STEMinist Network, initiated by United Nations Development Programme (UNDP) and United Nations Children's Fund (UNICEF)
 
@@ -186,30 +212,7 @@ I am passionate about developing an interdisciplinary approach to unraveling the
 <b><b>US/WO/CN:</b> [Splitting normalization method and device, audio feature extractor and chip](https://patents.google.com/patent/CN114093377A/en?oq=CN114093377A)</b><br> 
 Huaqiu Zhang, Dylan Richard Muir, Saeid Haghighatshoar, Hao Liu, <b>Peng Zhou</b>, Ning Qiao.
 
-# Paper Review
-* IEEE Transactions on Circuits and Systems I: Regular Papers
-* IEEE Transactions on Circuits and Systems II: Express Briefs
-* IEEE Transactions on Biomedical Circuits and Systems
-* IEEE Transactions on Cognitive and Developmental Systems
-* IEEE Journal on Emerging and Selected Topics in Circuits and Systems
-* Neural Networks
-* Nature npj Unconventional Computing
-* Artificial Intelligence Review
-* Neurocomputing
-* Memetic Computing
-* 2027 International Conference on Learning Representations (ICLR)
-* 2026 IEEE International Symposium on Circuits & Systems (ISCAS)
-* 2025 IEEE/ACM International Conference on Neuromorphic Systems (ICONS)
-* 2025 IEEE International Symposium on Circuits & Systems (ISCAS)
-* 2025 International Conference on Learning Representations (ICLR)
-* 2024 Conference on Neural Information Processing Systems (NeurIPS/NIPS)
-* 2024 IEEE/ACM International Conference on Neuromorphic Systems (ICONS)
-* 2024 IEEE Biomedical Circuits and Systems Conference (BIOCAS)
-* 2023 IEEE Biomedical Circuits and Systems Conference (BIOCAS)
-* 2023 IEEE International Symposium on Circuits & Systems (ISCAS)
-* 2022 IEEE International Symposium on Circuits & Systems (ISCAS)
-* 2022 IEEE International Midwest Symposium on Circuits and Systems (MWSCAS)
-* 2021 IEEE International Midwest Symposium on Circuits and Systems (MWSCAS)
+
 
 # Teaching Assistant
 * CSE 12: Computer Systems and Assembly Language and Lab, Spring 2022
