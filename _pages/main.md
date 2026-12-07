@@ -8,19 +8,33 @@ redirect_from:
   - /main.html
 ---
 
-I am Co-Founder and CTO of <b>[陆兮科技LuxiTech](https://www.luxitech.cn/)</b> . The name "Luxi" is inspired by the first female hominin fossil, dating back 3.2 million years. We are focusing on building brain-inspired large language models. These models are specifically designed to operate with high cognitive capabilities while consuming significantly less power compared to traditional LLMs. 
+I am a co-founder and CTO of <b>[LuxiTech](https://www.luxitech.cn/)</b>, where I lead research and development on efficient, brain-inspired foundation models and on-device inference. My research connects neuromorphic computing, memristors, and spiking neural networks with large language models and embodied intelligence. The name “Luxi” is inspired by Lucy, the 3.2-million-year-old hominin fossil.
 
-I received the Ph.D degree from the Department of Electrical and Computer Engineering (<b>[ECE](https://www.soe.ucsc.edu/departments/electrical-computer-engineering)</b>), University of California, Santa Cruz (<b>[UCSC](https://en.wikipedia.org/wiki/University_of_California,_Santa_Cruz)</b>). My research is co-supervised by <b>[Prof. Sung-Mo "Steve" Kang](https://en.wikipedia.org/wiki/Sung-Mo_Kang)</b> at <b>[Nanoelectronic Integrated Systems Laboratory](https://nisl.soe.ucsc.edu/)</b> and <b>[Prof. Jason Eshraghian](https://www.jasoneshraghian.com/)</b> at <b>[Neuromorphic Computing Group](https://ncg.ucsc.edu/)</b>, and focuses on neuromorphic computing, spiking neural networks, and their hardware implementation using memristors.
+## Research Interests
+
+* **NeuroAI and efficient foundation models:** brain-inspired sequence modeling, non-Transformer architectures, and sparse and low-bit computation.
+* **Neuromorphic computing and hardware–software co-design:** spiking neural networks, memristive and SRAM-based compute-in-memory, and energy-efficient inference.
+* **Embodied intelligence:** world models, world-action models, and vision-language-action models for efficient robot learning and deployment.
+
+## Academic Background
+
+I received the Ph.D degree from the Department of Electrical and Computer Engineering (<b>[ECE](https://www.soe.ucsc.edu/departments/electrical-computer-engineering)</b>), University of California, Santa Cruz (<b>[UCSC](https://en.wikipedia.org/wiki/University_of_California,_Santa_Cruz)</b>). My doctoral research was co-supervised by <b>[Prof. Sung-Mo “Steve” Kang](https://nisl.soe.ucsc.edu/background/)</b> (IEEE Life Fellow; ACM/AAAS/AAAI Fellow) at <b>[Nanoelectronic Integrated Systems Laboratory](https://nisl.soe.ucsc.edu/)</b> and <b>[Prof. Jason Eshraghian](https://www.jasoneshraghian.com/)</b> at <b>[Neuromorphic Computing Group](https://ncg.ucsc.edu/)</b>, and focuses on neuromorphic computing, spiking neural networks, and their hardware implementation using memristors.
 
 My bachelor’s degree was received in 2016 from the <b>[Experimental Class of Qiming College](http://qiming.hust.edu.cn/rcpy/syb.htm)</b>, an independent college for the cultivation of top innovative students at Huazhong University of Science and Technology (<b>[HUST](https://en.wikipedia.org/wiki/Huazhong_University_of_Science_and_Technology)</b>). Meanwhile, the degree is also awarded by the School of Artificial Intelligence and Automation (<b>[AIA](http://english.aia.hust.edu.cn/)</b>) at HUST.
+
+Since 2025, I have also been a postdoctoral researcher at City University of Hong Kong (<b>[CityUHK](https://www.cityu.edu.hk/en)</b>), advised by Prof. <b>[Arindam Basu](https://sites.google.com/view/brainsyslab/home)</b> (IEEE/AAIS/HKIE Fellow). My work there focuses on neuromorphic circuits and systems, including spiking neural networks, compute-in-memory, and software hardware co-design.
 
 I also obtained working experience from Synsense, a neuromorphic startup that spun out of the Institute of Neuroinformatics at the University of Zurich and ETH Zurich; and Tetramem, a computing-in-memory startup whose RRAM technologies are based on Yang research group at USC, Nanodevices and Integrated Systems Laboratory at UMass Amherst, and HP labs.
 
 I am passionate about developing an interdisciplinary approach to unraveling the mysteries of the brain and brain-inspired computing, spanning electrical and computer engineering, cognitive science, neuroscience, philosophy, etc. I am also a fan of basketball, skateboarding, snowboarding, ukulele, cats, Chinese calligraphy, and meditation. Feel free to reach out to me!
 
 # News
-* [Mar. 10, 2026] Paper <b>["SpikingBrain: Spiking Brain-inspired Large Models"]()</b>, has been accepted by Transactions on Machine Learning Research (TMLR)
-* [Jan. 21, 2026] Paper <b>["SRAM-Based Compute-in-Memory Accelerator for Linear-decay Spiking Neural Networks"]()</b>, has been accepted by 2026 IEEE International Symposium on Circuits & Systems (IEEE ISCAS)
+* [Nov. 23, 2026] The first version of the preprint <b>[Spiking World-Action Models for Robotic Manipulation](https://arxiv.org/abs/2611.30041)</b> was posted on arXiv.
+* [Nov. 01, 2026] <b>[SALUT: Signed-Digit Attention with Unified LUT-Based Compute for Ternary LLM Inference](https://oei.hust.edu.cn/info/1091/10499.htm)</b> was accepted at IEEE HPCA 2027. I am a co-corresponding author.
+* [Oct.1 2026] <b>[Dendritic computation bridges neuroscience and foundation models](https://doi.org/10.1038/s41467-026-77929-8)</b> was published in Nature Communications.
+* [Sep. 30, 2026] The first version of the preprint <b>[Spike-driven Vision-Language-Action Model](https://arxiv.org/abs/2609.39514)</b> was posted on arXiv.
+* [Mar. 10, 2026] Paper <b>["SpikingBrain: Spiking Brain-inspired Large Models"](https://openreview.net/forum?id=PNLShc0C6q)</b>, has been accepted by Transactions on Machine Learning Research (TMLR)
+* [Jan. 21, 2026] Paper <b>["SRAM-Based Compute-in-Memory Accelerator for Linear-decay Spiking Neural Networks"](https://doi.org/10.1109/ISCAS66217.2026.11562209)</b>, has been accepted by 2026 IEEE International Symposium on Circuits & Systems (IEEE ISCAS)
 * [Dec. 04, 2025] Paper <b>["Neuromorphic spike-based large language model"](https://academic.oup.com/nsr/advance-article/doi/10.1093/nsr/nwaf551/8365570)</b>, has been published in National Science Review.
 * [Oct. 31, 2025] Paper <b>["Memristive dynamical spiking neural networks with spatiotemporal heterogeneity"](https://pure.qub.ac.uk/en/publications/memristive-dynamical-spiking-neural-networks-with-spatiotemporal-/)</b>, has been accepted by 2025 International Conference on Machine Intelligence and Nature-InspireD Computing (MIND).
 * [Oct. 07, 2025] US Patent <b>["Divisive normalization method, device, audio feature extractor and a chip"](https://patents.google.com/patent/US12439203B2/en)</b>, has been granted.
@@ -67,6 +81,7 @@ I am passionate about developing an interdisciplinary approach to unraveling the
 
 # Working Experience
 * LuxiTech (Efficient, Brain-inspired Large Language Model)
+* City University of Hong Kong (Compute In-Memory, SRAM, RRAM, Software Hardware Co-design)
 * Tetramem (Compute In-Memory, Memristor)
 * Synsense (Neuromorphic Computing, Spiking Neural Network)
 
@@ -75,6 +90,8 @@ I am passionate about developing an interdisciplinary approach to unraveling the
 * IEEE CASS Cellular Nanoscale Networks and Memristor Array Computing (CNN-MAC) Technical Committee member
 
 # Conference Organizations
+* Research Track Technical Program Committee (TPC) Member, IEEE/ACM Design Automation Conference (DAC), 2027
+* Review Committee Member (RCM), IEEE International Symposium on Circuits and Systems (ISCAS), 2027
 * Technical Program Committee member of 2026 IEEE 8th International Conference on Artificial Intelligence Circuits and Systems (AICAS)
 * Track-chair, Review Committee of 2026 IEEE International Symposium on Circuits & Systems (ISCAS)
 * Program Committee member of 2025 IEEE/ACM International Conference on Neuromorphic Systems (ICONS)
@@ -88,59 +105,72 @@ I am passionate about developing an interdisciplinary approach to unraveling the
 * STEM4ALL STEMinist Network, initiated by United Nations Development Programme (UNDP) and United Nations Children's Fund (UNICEF)
 
 # Publications
-<b>[Gradient-based Neuromorphic Learning on Dynamical RRAM Arrays](https://ieeexplore.ieee.org/document/9961206)</b> <br> 
-<b>Peng Zhou</b>, Donguk Choi, Wei D. Lu, Sung-Mo Kang, and Jason K. Eshraghian.
-<i>IEEE Journal on Emerging and Selected Topics in Circuits and Systems, Nov 2022.</i>
 
-<b>[Biomimetic Spiking Neural Network based on Monolayer 2D Synapse with Short-Term Plasticity for Auditory Brainstem Processing]()</b> <br> 
-Jieun Kim<sup>＊</sup>, <b>Peng Zhou<sup>＊</sup></b>, Unbok Wi, Bo-Min Joo, Donguk Choi, Myeong-Lok Seol, SravyamPulavarthi, Linfeng Sun, Heejun Yang, Woo-Jong You, Jin-Woo Han, Sung-Mo Kang, and Bai-Sun Kong.
-<i>IEEE Transactions on Cognitive and Developmental Systems.</i>
+* <b>[SALUT: Signed-Digit Attention with Unified LUT-Based Compute for Ternary LLM Inference](https://oei.hust.edu.cn/info/1091/10499.htm)</b> — Accepted at IEEE HPCA 2027; co-corresponding author.
 
-<b>[Backpropagating Errors Through Memristive Spiking Neural Networks](https://arxiv.org/abs/2203.01426)</b> <br>
-<b>Peng Zhou</b>, Jason K. Eshraghian, Donguk Choi, and Sung-Mo Kang. 
-<i> IEEE International Symposium on Circuits and Systems</i>. <b>IEEE ISCAS 2023</b>.
+* <b>[Spiking World-Action Models for Robotic Manipulation](https://arxiv.org/abs/2611.30041)</b> — arXiv v1: November 23, 2026.
 
-<b>[A Fully Memristive Spiking Neural Network with Unsupervised Learning](https://arxiv.org/abs/2203.01416)</b> <br> 
-<b>Peng Zhou</b>, Donguk Choi, Jason K. Eshraghian, and Sung-Mo Kang. 
-<i> IEEE International Symposium on Circuits and Systems</i>. <b>IEEE ISCAS 2022</b>.
+* <b>[Dendritic computation bridges neuroscience and foundation models](https://doi.org/10.1038/s41467-026-77929-8)</b> — Nature Communications 17, 11654 (2026).
 
-<b>[Automatically Detecting Bregma and Lambda Points in Rodent Skull Anatomy Images](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0244378)</b> <br> 
-<b>Peng Zhou</b>, Zheng Liu, Hemmings Wu, Yuli Wang, and Shiva Abbaszadeha.
-<i>PLOS ONE, Dec 2020.</i>
+* <b>[Spike-driven Vision-Language-Action Model](https://arxiv.org/abs/2609.39514)</b> — arXiv v1: September 30, 2026.
 
-<b>[Towards Real-Time Machine Learning for Anomaly Detection](https://ieeexplore.ieee.org/abstract/document/9507937)</b> <br> 
-<b>Peng Zhou</b>, and Shiva Abbaszadeh
-<i> IEEE Nuclear Science Symposium and Medical Imaging Conference</i>. <b>IEEE NSS/MIC 2020</b>.
+* <b>[SpikingBrain: Spiking Brain-inspired Large Models](https://openreview.net/forum?id=PNLShc0C6q)</b> — Transactions on Machine Learning Research (TMLR), 2026.
 
-<b>[Scalable MatMul-free Language Modeling](https://arxiv.org/abs/2404.05892)</b> <br> 
-Rui-Jie Zhu, Yu Zhang, Ethan Sifferman, Tyler Sheaves, Yiqiao Wang, Dustin Richmond, <b>Peng Zhou^</b>, and Jason K. Eshraghian^.
-<i> Submitted to 2024 Neurips.</i>
+* <b>[SRAM-Based Compute-in-Memory Accelerator for Linear-decay Spiking Neural Networks](https://doi.org/10.1109/ISCAS66217.2026.11562209)</b> — IEEE ISCAS 2026; co-corresponding author.
 
-<b>[Gated Slot Attention for Efficient Linear-Time Sequence Modeling]()</b> <br> 
-Yu Zhang, Songlin Yang, Rui-jie Zhu, Yue Zhang, Leyang Cui, Yiqiao Wang, Bolun Wang, Freda Shi, Bailin Wang, Wei Bi, <b>Peng Zhou^</b>, Guohong Fu^.
-<i> Submitted to 2024 Neurips.</i>
+* <b>[Gradient-based Neuromorphic Learning on Dynamical RRAM Arrays](https://ieeexplore.ieee.org/document/9961206)</b> <br> 
+  <b>Peng Zhou</b>, Donguk Choi, Wei D. Lu, Sung-Mo Kang, and Jason K. Eshraghian.
+  <i>IEEE Journal on Emerging and Selected Topics in Circuits and Systems, Nov 2022.</i>
 
-<b>[How to Build a Memristive Integrate-and-Fire Model for Spiking Neuronal Signal Generation](https://ieeexplore.ieee.org/document/9618724)</b> <br> 
-Sung Mo Kang, Donguk Choi, Jason K. Eshraghian, <b>Peng Zhou</b>, Jieun Kim, Bai Sun Kong, Xiaojian Zhu, Ahmet Samil Demirkol, Alon Ascoli, Ronald Tetzlaff, Wei D. Lu, and Leon O. Chua.
-<i>IEEE Transactions on Circuits and Systems–I: Regular Papers, Nov 2021.</i> <b>2023 IEEE Transactions on Circuits and Systems Darlington Best Paper Award</b>
+* <b>[Biomimetic Spiking Neural Network based on Monolayer 2D Synapse with Short-Term Plasticity for Auditory Brainstem Processing]()</b> <br> 
+  Jieun Kim<sup>＊</sup>, <b>Peng Zhou<sup>＊</sup></b>, Unbok Wi, Bo-Min Joo, Donguk Choi, Myeong-Lok Seol, SravyamPulavarthi, Linfeng Sun, Heejun Yang, Woo-Jong You, Jin-Woo Han, Sung-Mo Kang, and Bai-Sun Kong.
+  <i>IEEE Transactions on Cognitive and Developmental Systems.</i>
 
-<b>[WIFA: A Weight Importance and Frequency aware Accelerator for SNN]()</b> <br> 
-Xuan Zhang, Zhuoran Song, <b>Peng Zhou</b>, Zhezhi He, Naifeng Jing, Li Jiang, Xiaoyao Liang.
-<i> 2024 IEEE International Conference on Computer Design </i>. <b>IEEE ICCD 2024</b>.
+* <b>[Backpropagating Errors Through Memristive Spiking Neural Networks](https://arxiv.org/abs/2203.01426)</b> <br>
+  <b>Peng Zhou</b>, Jason K. Eshraghian, Donguk Choi, and Sung-Mo Kang. 
+  <i> IEEE International Symposium on Circuits and Systems</i>. <b>IEEE ISCAS 2023</b>.
 
-<b>[Neuromorphic intermediate representation: a unified instruction set for interoperable brain-inspired computing](https://arxiv.org/abs/2311.14641)</b> <br> 
-Jens E Pedersen, Steven Abreu, Matthias Jobst, Gregor Lenz, Vittorio Fra, Felix C Bauer, Dylan R Muir, <b>Peng Zhou</b>, Bernhard Vogginger, Kade Heckel, Gianvito Urgese, Sadasivan Shankar, Terrence C Stewart, Jason K Eshraghian, Sadique Sheik. <b><i> Nature Communications </i></b> 15.1 (2024): 8122.
+* <b>[A Fully Memristive Spiking Neural Network with Unsupervised Learning](https://arxiv.org/abs/2203.01416)</b> <br> 
+  <b>Peng Zhou</b>, Donguk Choi, Jason K. Eshraghian, and Sung-Mo Kang. 
+  <i> IEEE International Symposium on Circuits and Systems</i>. <b>IEEE ISCAS 2022</b>.
 
-<b>[Eagle and finch: Rwkv with matrix-valued states and dynamic recurrence](https://arxiv.org/abs/2404.05892)</b> <br> 
-Bo Peng, et al., <b>Peng Zhou</b>, et al.
-<i> Conference on Language Modeling </i>. <b>COLM 2024</b>
+* <b>[Automatically Detecting Bregma and Lambda Points in Rodent Skull Anatomy Images](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0244378)</b> <br> 
+  <b>Peng Zhou</b>, Zheng Liu, Hemmings Wu, Yuli Wang, and Shiva Abbaszadeha.
+  <i>PLOS ONE, Dec 2020.</i>
 
-<b>[Rwkv: Reinventing rnns for the transformer era](https://arxiv.org/abs/2404.05892)</b> <br> 
-Bo Peng, et al., <b>Peng Zhou</b>, et al.
-<i> Empirical Methods in Natural Language Processing </i>. <b>EMNLP 2023</b>.
+* <b>[Towards Real-Time Machine Learning for Anomaly Detection](https://ieeexplore.ieee.org/abstract/document/9507937)</b> <br> 
+  <b>Peng Zhou</b>, and Shiva Abbaszadeh
+  <i> IEEE Nuclear Science Symposium and Medical Imaging Conference</i>. <b>IEEE NSS/MIC 2020</b>.
+
+* <b>[Scalable MatMul-free Language Modeling](https://arxiv.org/abs/2406.02528)</b> <br>
+  Rui-Jie Zhu, Yu Zhang, Steven Abreu, Ethan Sifferman, Tyler Sheaves, Yiqiao Wang, Dustin Richmond, Sumit Bam Shrestha, <b>Peng Zhou</b>, and Jason K. Eshraghian.
+  <i>arXiv preprint, 2024.</i>
+
+* <b>[Gated Slot Attention for Efficient Linear-Time Sequence Modeling](https://proceedings.neurips.cc/paper_files/paper/2024/hash/d3f39e51f5f634fb16cc3e658f8512b9-Abstract-Conference.html)</b> <br>
+  Yu Zhang, Songlin Yang, Rui-jie Zhu, Yue Zhang, Leyang Cui, Yiqiao Wang, Bolun Wang, Freda Shi, Bailin Wang, Wei Bi, <b>Peng Zhou^</b>, Guohong Fu^.
+  <i>NeurIPS 2024.</i>
+
+* <b>[How to Build a Memristive Integrate-and-Fire Model for Spiking Neuronal Signal Generation](https://ieeexplore.ieee.org/document/9618724)</b> <br> 
+  Sung Mo Kang, Donguk Choi, Jason K. Eshraghian, <b>Peng Zhou</b>, Jieun Kim, Bai Sun Kong, Xiaojian Zhu, Ahmet Samil Demirkol, Alon Ascoli, Ronald Tetzlaff, Wei D. Lu, and Leon O. Chua.
+  <i>IEEE Transactions on Circuits and Systems–I: Regular Papers, Nov 2021.</i> <b>2023 IEEE Transactions on Circuits and Systems Darlington Best Paper Award</b>
+
+* <b>[WIFA: A Weight Importance and Frequency aware Accelerator for SNN]()</b> <br> 
+  Xuan Zhang, Zhuoran Song, <b>Peng Zhou</b>, Zhezhi He, Naifeng Jing, Li Jiang, Xiaoyao Liang.
+  <i> 2024 IEEE International Conference on Computer Design </i>. <b>IEEE ICCD 2024</b>.
+
+* <b>[Neuromorphic intermediate representation: a unified instruction set for interoperable brain-inspired computing](https://arxiv.org/abs/2311.14641)</b> <br> 
+  Jens E Pedersen, Steven Abreu, Matthias Jobst, Gregor Lenz, Vittorio Fra, Felix C Bauer, Dylan R Muir, <b>Peng Zhou</b>, Bernhard Vogginger, Kade Heckel, Gianvito Urgese, Sadasivan Shankar, Terrence C Stewart, Jason K Eshraghian, Sadique Sheik. <b><i> Nature Communications </i></b> 15.1 (2024): 8122.
+
+* <b>[Eagle and finch: Rwkv with matrix-valued states and dynamic recurrence](https://arxiv.org/abs/2404.05892)</b> <br> 
+  Bo Peng, et al., <b>Peng Zhou</b>, et al.
+  <i> Conference on Language Modeling </i>. <b>COLM 2024</b>
+
+* <b>[RWKV: Reinventing RNNs for the Transformer Era](https://arxiv.org/abs/2305.13048)</b> <br>
+  Bo Peng, et al., <b>Peng Zhou</b>, et al.
+  <i> Empirical Methods in Natural Language Processing </i>. <b>EMNLP 2023</b>.
 
 # Open-source Framework
-<b>[snnTorch](https://snntorch.readthedocs.io/en/latest/)</b>: a Python package for trainig spiking neural networks, compatible with GPUs and Graphcore’s Intelligence Processing Units (IPUs). <br>
+<b>[snnTorch](https://snntorch.readthedocs.io/en/latest/)</b>: a Python package for training spiking neural networks, compatible with GPUs and Graphcore’s Intelligence Processing Units (IPUs). <br>
 
 <b>[Rockpool](https://synsense.gitlab.io/rockpool/)</b>: a Python package for training spiking neural networks, compatible with GPUs and Synsense's Xylo. <br> 
 
@@ -157,6 +187,7 @@ Bo Peng, et al., <b>Peng Zhou</b>, et al.
 Huaqiu Zhang, Dylan Richard Muir, Saeid Haghighatshoar, Hao Liu, <b>Peng Zhou</b>, Ning Qiao.
 
 # Paper Review
+* Reviewer, IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2027
 * IEEE Transactions on Circuits and Systems I: Regular Papers
 * IEEE Transactions on Circuits and Systems II: Express Briefs
 * IEEE Transactions on Biomedical Circuits and Systems
