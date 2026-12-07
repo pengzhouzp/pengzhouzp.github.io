@@ -187,7 +187,6 @@ I am passionate about developing an interdisciplinary approach to unraveling the
 Huaqiu Zhang, Dylan Richard Muir, Saeid Haghighatshoar, Hao Liu, <b>Peng Zhou</b>, Ning Qiao.
 
 # Paper Review
-* Reviewer, IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2027
 * IEEE Transactions on Circuits and Systems I: Regular Papers
 * IEEE Transactions on Circuits and Systems II: Express Briefs
 * IEEE Transactions on Biomedical Circuits and Systems
@@ -198,6 +197,7 @@ Huaqiu Zhang, Dylan Richard Muir, Saeid Haghighatshoar, Hao Liu, <b>Peng Zhou</b
 * Artificial Intelligence Review
 * Neurocomputing
 * Memetic Computing
+* 2027 International Conference on Learning Representations (ICLR)
 * 2026 IEEE International Symposium on Circuits & Systems (ISCAS)
 * 2025 IEEE/ACM International Conference on Neuromorphic Systems (ICONS)
 * 2025 IEEE International Symposium on Circuits & Systems (ISCAS)
